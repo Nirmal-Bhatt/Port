@@ -1,0 +1,144 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+html,body{
+    height:100%;
+    width:100%;
+    padding:15px 4px;
+
+}
+
+main{
+    height:100%;
+    width: 100%;
+    background-color: rgb(245, 245, 245);
+    border-radius: 16px;
+    display:grid;
+    grid-template-columns: 30% 20% 30% 18%;
+    grid-template-rows: 20% 55% 25%;
+    grid-template-areas:
+     "profile title title title"
+    "profile flamingo flamingo stats"
+     "profile apple oy oy";
+     gap: 5px;
+     padding:8px 0px 8px 0px;
+    position: relative;
+}
+
+profile{
+    background-color: aqua;
+    grid-area: profile;
+    border-radius: 16px;
+    margin-left: 0px;
+    background:url(/assests/profile.png);
+    background-size: cover;
+    border-radius: 16px;
+    
+}
+
+title{
+    background-color: aquamarine;
+    grid-area: title;
+    border-radius: 16px;
+    position: relative;
+}
+
+flamingo{
+    grid-area:flamingo;
+    border-radius: 16px;
+    background: url(/assests/gratisography-paper-flamingo-free-stock-photo-800x525.jpg);
+    background-size: cover;
+}
+
+stats{
+    background-color:transparent;
+    grid-area: stats;
+    border-radius: 16px;
+    position: relative;
+}
+
+apple{
+    background-color:transparent;
+    grid-area: apple;
+    border-radius: 16px;
+    background: url(/assests/apple-logo-apple-1652783379.jpg);
+    background-size: cover;
+    gap: 20px;
+}
+
+
+oy{
+    width: 90%;
+    background-color: rgb(255, 196, 102);
+    grid-area:oy;
+    border-radius: 16px;
+    display: flex;
+}
+
+orb img{
+    height: 100%;
+    width:60%;
+    border-top-left-radius: 16px;   
+    border-bottom-left-radius: 16px;
+}
+
+yellowc{
+    flex:1;
+    border-radius: 16px;
+    padding: 20px;
+}
+
+h1{
+    color: black;
+    position: absolute;
+    left:600px;
+    font-size: 110px;
+    top:0px;
+    width:70%;
+}
+
+stats .stat1{
+    height: 50%;
+    width: 50%;
+    background-color:rgb(169, 217, 214) ;
+    padding: 20px 10px 10px 10px;
+    margin-left: 47px;
+    margin-bottom: 0px;
+    border-top-left-radius:10px ;
+    border-top-right-radius:10px ;
+}
+
+.stat1 .content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 120%;
+}
+
+stats .stat2{
+    height: 50%;
+    width: 50%;
+    background-color:rgb(139, 112, 186) ;
+    padding: 10px;
+    margin-left: 47px;
+    border-bottom-left-radius:10px ;
+    border-bottom-right-radius:10px ;
+    color: white;
+}
+
+
+.stat2 .content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 120%;
+}
+
+
